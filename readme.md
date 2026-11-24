@@ -16,7 +16,7 @@ technologies:
     'Vercel',
   ]
 github: 'https://github.com/mr-anvesh/chess-analysis'
-live: 'https://chess-analysis.anvesh.dev'
+live: 'https://aichess.anvesh.dev'
 timeline: '1 month'
 role: 'Full Stack'
 team: 'Solo'
